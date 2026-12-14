@@ -90,8 +90,8 @@ ConnectivityReport | :heavy_check_mark: | Share connectivity report
 ## Known Issues
 
 * LAN: A connection through USB-Ethernet and developer mode is not possible.
-* LAN: Nothing is encrypted. The SFTP password and the pairing packets travel
-  in clear text on the local network.
+* LAN: UDP and mDNS discovery is unencrypted and exposes the device ID and
+  protocol version; UDP discovery also includes the device name.
 * Presenter: the pointer overlay of the desktop client is a full screen
   translucent window; on some NVIDIA setups each appearance makes the screen
   flicker black for a moment. This comes from the desktop side.

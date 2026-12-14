@@ -134,7 +134,7 @@ Page {
 
                 EncryptionInfo {
                     width: parent.width
-                    encryptionInfo: _device ? _device.encryptionInfo() : ""
+                    encryptionInfo: _device && (_device.isPairRequested || _device.isPairRequestedByPeer) ? _device.encryptionInfo() : ""
                 }
             }
 
@@ -165,7 +165,7 @@ Page {
 
                 EncryptionInfo {
                     width: parent.width
-                    encryptionInfo: _device ? _device.encryptionInfo() : ""
+                    encryptionInfo: _device && (_device.isPairRequested || _device.isPairRequestedByPeer) ? _device.encryptionInfo() : ""
                 }
             }
 
